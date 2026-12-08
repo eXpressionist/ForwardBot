@@ -35,6 +35,9 @@ LOG_LEVEL=INFO
 
 `TARGET_CHANNEL_ID` can be a channel username such as `@my_channel` or a numeric channel ID.
 
+For deployment on Telegram's infrastructure, see the
+[Telegram Serverless migration guide](docs/telegram-serverless.md).
+
 ## Run With Docker
 
 ```bash

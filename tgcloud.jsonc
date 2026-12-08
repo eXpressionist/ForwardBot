@@ -1,0 +1,6 @@
+{
+  "schedules": {
+    "recover-media": { "task": "publishMedia", "cron": "* * * * *" },
+    "prune-media": { "task": "publishMedia", "cron": "17 3 * * *", "input": { "prune": true } }
+  }
+}

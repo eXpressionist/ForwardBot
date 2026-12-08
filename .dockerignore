@@ -1,5 +1,11 @@
 .git
 .github
+.tgcloud
+node_modules
+tgcloud
+tgcloud.jsonc
+tests
+scripts/export_tracked_chats.py
 .env
 .env.*
 !.env.example
