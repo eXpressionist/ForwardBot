@@ -1,4 +1,5 @@
-import { db, sql } from 'sdk';
+import { db } from 'sdk';
+import { sql } from 'sdk/db';
 import { isAllowed, settings } from '../lib/chats.js';
 import { publish, wakePublisher } from '../lib/media.js';
 

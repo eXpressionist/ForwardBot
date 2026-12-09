@@ -1,4 +1,5 @@
-import { api, db, sql } from 'sdk';
+import { api, db } from 'sdk';
+import { sql } from 'sdk/db';
 
 const PAGE_SIZE = 25;
 

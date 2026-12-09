@@ -1,4 +1,5 @@
-import { api, db, sql } from 'sdk';
+import { api, db } from 'sdk';
+import { sql } from 'sdk/db';
 import { settings } from '../lib/chats.js';
 
 // Operator-only via tgcloud run. No handler, endpoint or schedule calls this task.

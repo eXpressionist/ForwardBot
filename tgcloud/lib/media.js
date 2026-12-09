@@ -1,4 +1,5 @@
-import { api, db, sql, tasks } from 'sdk';
+import { api, db, tasks } from 'sdk';
+import { sql } from 'sdk/db';
 import { chatTitle } from './chats.js';
 
 const ALBUM_DELAY_SECONDS = 3;

@@ -1,4 +1,5 @@
-import { db, sql } from 'sdk';
+import { db } from 'sdk';
+import { sql } from 'sdk/db';
 
 export function isGroup(chat) {
   return chat.type === 'group' || chat.type === 'supergroup';
